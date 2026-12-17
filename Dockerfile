@@ -1,5 +1,5 @@
-FROM quay.io/fedora/httpd-24:20260909@sha256:1ae6681782b8407d11900be0276a9887ccdfb9feee7e22e7c478a2f428c85a26 AS upstream
-FROM ghcr.io/radiorabe/ubi9-minimal:0.12.0@sha256:ddf3ac33c48b5005cc325732cb547279a926f29b3db9adcbd844f1cf94dcf831 AS build
+FROM quay.io/fedora/httpd-24:20261216@sha256:a752725d7dee75423ab2e518bde29f08deef81813f2fb38df0dd0b7356ea5702 AS upstream
+FROM ghcr.io/radiorabe/ubi9-minimal:0.12.1@sha256:9a3f83629f9dd656727266b28ceb962824a337c34dab911ff4f0fce75acea642 AS build
 
 ENV APP_ROOT=/opt/app-root
 
